@@ -1,0 +1,17 @@
+name: Rebuild site
+
+on:
+  push:
+    branches: [main]
+    paths: ["skills/*/SKILL.md"]
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - run: >
+          gh api repos/ronykax/skills-site/dispatches
+          -f event_type=skills-updated
+          -f "client_payload[sha]=${{ github.sha }}"
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
