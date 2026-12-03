@@ -1,7 +1,6 @@
 ---
 name: shadcn-theme
 description: Generate shadcn/ui OKLCH color themes for light and dark mode. Use when the user asks for a shadcn theme, palette, or color system.
-compatibility: Works standalone with CSS-variable shadcn/ui projects. Python 3 is optional for the two bundled scripts (`coloraide` + `tinycss2`; see scripts/requirements.txt).
 ---
 
 # shadcn Theme
