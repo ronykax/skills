@@ -19,6 +19,21 @@ npx skills add ronykax/skills
 
 ## Sponsors
 
-Sponsor spots are open. Companies and individuals who sponsor this project get their logo featured here.
+These spots are open. Sponsor this project to put your logo here, where every developer who installs these skills will see it. [Become a sponsor →](https://github.com/sponsors/ronykax)
 
-[Become a sponsor](https://github.com/sponsors/ronykax)
+<a href="https://github.com/sponsors/ronykax">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/sponsor-spots-dark.svg">
+    <img src=".github/sponsor-spots-light.svg" alt="Four open sponsor spots. Select to sponsor on GitHub." width="560">
+  </picture>
+</a>
+
+<br>
+
+---
+
+<sub>
+Facing issues? Open an <a href="https://github.com/ronykax/skills/issues">issue</a>.
+<br>
+© 2026 Rony Kati. Licensed under the <a href="LICENSE">Apache License 2.0</a>.
+</sub>
