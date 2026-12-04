@@ -2,8 +2,8 @@
 
 These are my [Agent Skills](https://agentskills.io), a standardized way to give AI agents new capabilities and expertise.
 
-![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/ronykax)
-![GitHub Repo stars](https://img.shields.io/github/stars/ronykax/skills)
+<!-- ![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/ronykax)
+![GitHub Repo stars](https://img.shields.io/github/stars/ronykax/skills) -->
 
 | Name | Summary |
 | :- | :- |
